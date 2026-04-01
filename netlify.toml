@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+
+# The following plugin is optional but sometimes recommended for older Next.js setups on Netlify.
+# Modern Netlify automatically detects Next.js and utilizes its Advanced Next.js runtime.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
